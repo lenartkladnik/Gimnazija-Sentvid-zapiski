@@ -29,3 +29,15 @@ Zapiski za 1. in 2. letnik Gimnazije Šentvid.
 - PSI (Marina Vidmar)
 - SOC (Jana Ratkai)
 
+## 3. letnik (2026/27)
+- SLO (Irena Velikonja Kolar)
+- ANG (Polona Cimerman)
+- ŠPA (David Heredero Zorzo)
+- MAT (Jaka Erker)
+- FIZ (Manja Finžgar)
+- KEM (Vesna Pahor)
+- BIO (Mihael Tratnik)
+- ZGO (Andreja Droljc)
+- GEO (Helena Lazar)
+- FIL (Jana Ratkai)
+
